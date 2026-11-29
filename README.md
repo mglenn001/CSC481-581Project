@@ -95,6 +95,8 @@ make test           # Runs the tests without rebuilding
 
 ### 5. Run the program (from the build folder)
 
+The `main.cpp` file is a platformer base built to test the Milestone 1–4 engine systems (physics, collisions, scaling, timeline, events, replay, and peer-to-peer networking). It also serves as a clean starting point that teammates can reuse in their own individual repositories.
+
 No need to run `./server` command because this is Peer-to-Peer. You can add the network data format name after the client ID.
 
 #### On the **first terminal**:
@@ -124,7 +126,20 @@ You should see Game Engine window(s) open.
 
 ----------
 
-### 6. Run the experiments (from the build folder)
+### 6. Run the game (from the build folder)
+
+The `space_invaders.cpp` file is a simple, single-player Space Invaders game that combines the core Milestone 1–4 engine modules with the new Milestone 5 systems (custom memory pool and input chords). Its straightforward single-file structure makes it easy for teammates to reuse and modify in their own individual repositories.
+
+#### In the **terminal**:
+
+```bash
+./space_invaders
+
+```
+
+----------
+
+### 7. Run the experiments (from the build folder)
 
 #### In the **terminal**:
 
@@ -139,13 +154,25 @@ Each experiment changes one factor and keeps the others fixed. Every condition i
 
 ## Game Control
 
+**Main Engine** (`./main`)
+
 * **A** — Move Left
 * **D** — Move Right
 * **W** — Jump
-* **Shift** — Hold to Run
+* **Hold Shift** — Run
 * **T** — Toggle Resolution Scaling (Proportional vs. Pixel)
 * **P** — Pause / Unpause
-* **+ / -** — Increase / Decrease game speed
+* **+ / -** — Increase / Decrease game speed and replay speed (0.5x, 1x, 2x) during playback
 * **R** — Start / Stop recording a replay
 * **V** — Play the replay / Stop playback (the live game is frozen while it plays)
-* **+ / -** during playback — Replay speed (0.5x, 1x, 2x)
+
+**Space Invaders** (`./space_invaders`)
+
+* **A** — Move Left
+* **D** — Move Right
+* **A + D** — Activate Shield (1.5s duration, 5s recharge)
+* **Double-tap A / D** — Dash Left / Dash Right
+* **Space** — Shoot
+* **P** — Pause / Unpause
+* **Enter** — Start / Restart game
+* **Esc** — Quit
